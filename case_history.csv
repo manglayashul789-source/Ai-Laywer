@@ -1,0 +1,5 @@
+case_id,date,client_name,case_type,priority,status,matched_section,case_score
+CASE001,2026-05-17,Rahul Kumar,Cyber Crime,High,Pending,IT Act 66,60
+CASE002,2026-05-17,Anjali Sharma,Family Case,Medium,Open,Family Law,40
+CASE003,2026-05-17,Rohit Singh,Property Case,Low,Closed,Property Law,50
+CASE004,2026-05-31,yashul mangla,Other,High,Open,IPC 420,70
